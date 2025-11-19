@@ -5,7 +5,8 @@ import SocialMedia from "@/components/SocialMedia";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { SubText, SubTitle } from "@/components/ui/text";
-// import { categoriesData, quickLinksData } from "@/constants/data";
+import { customerServiceData, quickLinksData } from "@/constants/data";
+import { Locate, Mail, Phone, Timer } from "lucide-react";
 import Link from "next/link";
 import React from "react";
 
@@ -18,48 +19,50 @@ const Footer = () => {
           <div className="space-y-4">
             <Logo />
             <SubText>
-              Discover curated furniture collections at Shopcart, blending style
-              and comfort to elevate your living spaces.
+              Sweet beginnings in 2025, crafting every treat with love and the
+              freshest ingredients.
             </SubText>
-            <SocialMedia className="text-darkColor/60"
-              iconClassName="border-darkColor/60 hover:border-shop_light_green hover:text-shop_light_green"
+            <SocialMedia
+              className="text-darkColor/60"
+              iconClassName="border-darkColor/60 hover:border-shop_light_brown hover:text-shop_light_brown"
               tooltipClassName="bg-darkColor text-white"
             />
           </div>
           <div>
             <SubTitle>Quick Link</SubTitle>
             <ul className="space-y-3 mt-4">
-              {/* {quickLinksData?.map((item) => (
+              {quickLinksData?.map((item) => (
                 <li key={item?.title} className="my-2">
                   <Link
                     href={item.href}
-                    className="hover:text-shop_light_green hoverEffect font-medium"
+                    className="hover:text-shop_light_brown hoverEffect font-medium"
                   >
                     {item?.title}
                   </Link>
                 </li>
-              ))} */}
+              ))}
             </ul>
           </div>
           <div>
             <SubTitle>Categories</SubTitle>
             <ul className="space-y-3 mt-4">
-              {/* {categoriesData?.map((item) => (
+              {customerServiceData?.map((item) => (
                 <li key={item?.title} className="my-2">
                   <Link
                     href={`/categories/${item.href}`}
-                    className="hover:text-shop_light_green hoverEffect font-medium"
+                    className="hover:text-shop_light_brown hoverEffect font-medium"
                   >
                     {item?.title}
                   </Link>
                 </li>
-              ))} */}
+              ))}
             </ul>
           </div>
           <div className="space-y-4">
-            <SubTitle>Newsletter</SubTitle>
+            <SubTitle>Stay Sweet with Our Newsletter</SubTitle>
             <SubText>
-              Subscribe to our newsletter for the latest updates.
+              Get the latest updates on new products, special offers, and baking
+              tips
             </SubText>
             <form action="" className="space-y-3">
               <Input placeholder="Email" type="email" required />
@@ -71,7 +74,8 @@ const Footer = () => {
         </div>
         <div className="py-6 border-t text-center text-sm text-gray-600">
           <div>
-            © {new Date().getFullYear()} <Logo className="text-sm"/>. All rights reserved.
+            © {new Date().getFullYear()} <Logo className="text-sm" />. All
+            rights reserved.
           </div>
         </div>
       </Container>

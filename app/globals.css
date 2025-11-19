@@ -22,6 +22,14 @@
   --color-lightText: #ababab;
   --color-lightGreen: #93D991;
   --color-productBg: #f1f3f8;
+  --color-shop_red: #ec003f;
+  --color-shop_dark_red: #93002a;
+  --color-shop_light: #fff7ee;
+  --color-shop_brown: #7b3306;
+  --color-shop_light_red: #ec003f;
+  --color-shop_light_brown: #bd5b1e;
+  --color-shop_light_orange: #f9dd9f;
+  --color-shop_bg_pink: #ffe4e6;
 }
 
 @theme inline {

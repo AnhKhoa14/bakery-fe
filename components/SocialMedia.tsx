@@ -1,6 +1,6 @@
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
 import { cn } from '@/lib/utils';
-import { Facebook, Github, Linkedin } from 'lucide-react';
+import { Facebook, Github, Instagram, Linkedin } from 'lucide-react';
 import Link from 'next/link';
 import React from 'react'
 
@@ -13,18 +13,13 @@ const socialLinks = [
   {
     title: "Facebook",
     href: "https://www.facebook.com/",
-    icon: <Facebook className="w-5 h-5" />, // Replace with actual icon component or class
+    icon: <Facebook className="w-5 h-5" />, 
   },
   {
-    title: "Github",
-    href: "https://github.com/",
-    icon: <Github className="w-5 h-5" />, // Replace with actual icon component or class
-  },
-  {
-    title: "LinkedIn",
-    href: "https://www.linkedin.com",
-    icon: <Linkedin className="w-5 h-5" />, // Replace with actual icon component or class
-  },
+    title: "Instagram",
+    href: "https://www.instagram.com/",
+    icon: <Instagram className="w-5 h-5" />, 
+  }
 ];
 const SocialMedia = ({className, iconClassName, tooltipClassName}: SocialMediaProps) => {
    return (

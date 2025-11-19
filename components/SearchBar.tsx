@@ -1,9 +1,10 @@
+import { Search } from 'lucide-react'
 import React from 'react'
 
 const SearchBar = () => {
   return (
     <div>
-      <input type="text" placeholder="Search..." />
+      <Search className='w-5 h-5 hover:text-shop_light_brown hoverEffect' />
     </div>
   )
 }
